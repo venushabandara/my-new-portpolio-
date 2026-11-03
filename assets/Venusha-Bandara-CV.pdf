@@ -1,0 +1,99 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 5775 >>
+stream
+q
+0.04 0.06 0.10 rg 0 760 595 82 re f
+0.21 0.65 1.00 RG 2 w 0 760 595 0 m 595 760 l S
+Q
+BT
+/F2 20 Tf 1 1 1 rg 40 805 Td (VENUSHA BANDARA) Tj ET
+BT
+/F1 10 Tf 0.21 0.65 1.00 rg 40 788 Td (SOFTWARE ENGINEERING INTERN CANDIDATE  |  UNDERGRADUATE IN COMPUTING & INFORMATION SYSTEMS) Tj ET
+BT
+/F1 8.5 Tf 0.7 0.75 0.82 rg 40 770 Td (Email: venushabandara207@gmail.com   |   Phone: +94 76 664 5795   |   GitHub: github.com/venushabandara   |   Sri Lanka) Tj ET
+BT /F2 11 Tf 0.15 0.55 0.95 rg 40 723 Td (PROFESSIONAL SUMMARY) Tj ET
+q 0.8 0.85 0.9 RG 0.5 w 40 720 m 555 720 l S Q
+BT /F1 9 Tf 0.15 0.15 0.2 rg 40 707 Td (Undergraduate pursuing a BSc \(Hons\) in Computing and Information Systems at Sabaragamuwa University of Sri Lanka.) Tj ET
+BT /F1 9 Tf 0.15 0.15 0.2 rg 40 695 Td (Passionate about software engineering, web development, database-driven applications, and modern technologies.) Tj ET
+BT /F1 9 Tf 0.15 0.15 0.2 rg 40 683 Td (Eager to contribute analytical, engineering, and problem-solving skills to real-world software engineering internship teams.) Tj ET
+BT /F2 11 Tf 0.15 0.55 0.95 rg 40 663 Td (EDUCATION) Tj ET
+q 0.8 0.85 0.9 RG 0.5 w 40 660 m 555 660 l S Q
+BT /F2 9.5 Tf 0.1 0.1 0.1 rg 40 647 Td (Sabaragamuwa University of Sri Lanka) Tj ET
+BT /F1 9 Tf 0.4 0.4 0.4 rg 450 647 Td (2024 - 2028 \(Expected\)) Tj ET
+BT /F1 9 Tf 0.2 0.3 0.4 rg 40 635 Td (BSc \(Hons\) in Computing and Information Systems) Tj ET
+BT /F2 9.5 Tf 0.1 0.1 0.1 rg 40 620 Td (Taxilla Central College, Horana) Tj ET
+BT /F1 9 Tf 0.4 0.4 0.4 rg 480 620 Td (2018 - 2022) Tj ET
+BT /F1 9 Tf 0.2 0.3 0.4 rg 40 608 Td (GCE Advanced Level \(2022\) - Mathematics Stream: 1B 2C  |  GCE Ordinary Level \(2018\): 9A Distinctions) Tj ET
+BT /F2 11 Tf 0.15 0.55 0.95 rg 40 588 Td (TECHNICAL SKILLS) Tj ET
+q 0.8 0.85 0.9 RG 0.5 w 40 585 m 555 585 l S Q
+BT /F2 8.5 Tf 0.15 0.2 0.3 rg 40 572 Td (- Programming Languages: ) Tj ET
+BT /F1 8.5 Tf 0.25 0.3 0.35 rg 165 572 Td (Java, Python, JavaScript, PHP, SQL, HTML5, CSS3) Tj ET
+BT /F2 8.5 Tf 0.15 0.2 0.3 rg 40 560 Td (- Frameworks & Libraries: ) Tj ET
+BT /F1 8.5 Tf 0.25 0.3 0.35 rg 165 560 Td (Spring Boot, Node.js, React.js) Tj ET
+BT /F2 8.5 Tf 0.15 0.2 0.3 rg 40 548 Td (- Databases & Storage: ) Tj ET
+BT /F1 8.5 Tf 0.25 0.3 0.35 rg 165 548 Td (MySQL, MongoDB, MariaDB) Tj ET
+BT /F2 8.5 Tf 0.15 0.2 0.3 rg 40 536 Td (- Developer Tools: ) Tj ET
+BT /F1 8.5 Tf 0.25 0.3 0.35 rg 165 536 Td (Git, GitHub, Postman, VS Code, XAMPP) Tj ET
+BT /F2 8.5 Tf 0.15 0.2 0.3 rg 40 524 Td (- Engineering Concepts: ) Tj ET
+BT /F1 8.5 Tf 0.25 0.3 0.35 rg 165 524 Td (REST APIs, OOP, CRUD Operations, Authentication, Session Management, Agile, Responsive Web Design) Tj ET
+BT /F2 11 Tf 0.15 0.55 0.95 rg 40 496 Td (SELECTED PROJECTS) Tj ET
+q 0.8 0.85 0.9 RG 0.5 w 40 493 m 555 493 l S Q
+BT /F2 9 Tf 0.1 0.1 0.15 rg 40 480 Td (TraffiX - AI-Based Traffic Violation Detection & Monitoring System) Tj ET
+BT /F2 8 Tf 0.21 0.5 0.85 rg 48 469 Td (Tech: UI/UX Design & Frontend Development) Tj ET
+BT /F1 8.5 Tf 0.25 0.25 0.3 rg 48 459 Td (- Intelligent traffic monitoring platform automating vehicle detection and violation tracking with AI computer vision.) Tj ET
+BT /F1 8.5 Tf 0.25 0.25 0.3 rg 48 449 Td (- Designed high-tech dashboards, detected vehicle displays, real-time alert feeds, and intuitive data visualizations.) Tj ET
+BT /F2 9 Tf 0.1 0.1 0.15 rg 40 436 Td (Clothing Store - E-Commerce Web Application) Tj ET
+BT /F2 8 Tf 0.21 0.5 0.85 rg 48 425 Td (Tech: PHP, MySQL, HTML, CSS, JavaScript) Tj ET
+BT /F1 8.5 Tf 0.25 0.25 0.3 rg 48 415 Td (- Full-stack online clothing store with product catalog browsing, customer interactions, cart handling, and order management.) Tj ET
+BT /F1 8.5 Tf 0.25 0.25 0.3 rg 48 405 Td (- GitHub: https://github.com/venushabandara/Clothing-store) Tj ET
+BT /F2 9 Tf 0.1 0.1 0.15 rg 40 392 Td (VenuB Care - Hospital Management System) Tj ET
+BT /F2 8 Tf 0.21 0.5 0.85 rg 48 381 Td (Tech: PHP, MySQL, HTML, CSS, JavaScript) Tj ET
+BT /F1 8.5 Tf 0.25 0.25 0.3 rg 48 371 Td (- Web-based hospital management application featuring multi-role Admin, Doctor, and Patient portals.) Tj ET
+BT /F1 8.5 Tf 0.25 0.25 0.3 rg 48 361 Td (- Built robust authentication, CRUD records, password hashing, prepared statements for SQL injection prevention & CSRF protection.) Tj ET
+BT /F2 9 Tf 0.1 0.1 0.15 rg 40 348 Td (Smart Task Management \(In Active Development\)) Tj ET
+BT /F2 8 Tf 0.21 0.5 0.85 rg 48 337 Td (Tech: Spring Boot, React.js, MongoDB, RESTful APIs) Tj ET
+BT /F1 8.5 Tf 0.25 0.25 0.3 rg 48 327 Td (- Full-stack task management application engineered for creating, organizing, prioritizing, and tracking development workflows.) Tj ET
+BT /F1 8.5 Tf 0.25 0.25 0.3 rg 48 317 Td (- Architecture based on RESTful microservice concepts and responsive single-page design.) Tj ET
+BT /F2 11 Tf 0.15 0.55 0.95 rg 40 292 Td (VOLUNTEER EXPERIENCE & ACTIVITIES) Tj ET
+q 0.8 0.85 0.9 RG 0.5 w 40 289 m 555 289 l S Q
+BT /F2 8.5 Tf 0.15 0.15 0.2 rg 40 276 Td (- Society of Computer Sciences \(SOCS\) - SUSL: ) Tj ET
+BT /F1 8.5 Tf 0.3 0.35 0.4 rg 210 276 Td (Active Member - Contributing to technical events and tech community initiatives) Tj ET
+BT /F2 8.5 Tf 0.15 0.15 0.2 rg 40 265 Td (- ZeroPlastic Community of SUSL: ) Tj ET
+BT /F1 8.5 Tf 0.3 0.35 0.4 rg 210 265 Td (Active Member - Environmental advocacy and student-led sustainability campaigns) Tj ET
+BT /F2 8.5 Tf 0.15 0.15 0.2 rg 40 254 Td (- IEEE Student Member: ) Tj ET
+BT /F1 8.5 Tf 0.3 0.35 0.4 rg 210 254 Td (Sabaragamuwa University Student Branch - Participating in technical conferences & workshops) Tj ET
+BT /F2 8.5 Tf 0.15 0.15 0.2 rg 40 243 Td (- IEEE Day 2025: ) Tj ET
+BT /F1 8.5 Tf 0.3 0.35 0.4 rg 210 243 Td (Logistics Team Member - Coordinated technical event operations and logistical planning) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000006084 00000 n 
+0000006154 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6229
+%%EOF

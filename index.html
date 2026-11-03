@@ -1,0 +1,1101 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Venusha Bandara — Software Developer & Computing Undergraduate at Sabaragamuwa University of Sri Lanka. Available for Software Engineering Internships.">
+  <meta name="keywords" content="Venusha Bandara, Software Engineer Intern, Web Developer, Portfolio, Sabaragamuwa University, Java, Python, PHP, JavaScript, React">
+  <meta name="author" content="Venusha Bandara">
+  <meta name="theme-color" content="#050608">
+  <title>Venusha Bandara — Software Developer & Computing Undergraduate</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%2335A7FF'/%3E%3Cstop offset='100%25' stop-color='%23A855F7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='%23050608'/%3E%3Cpath d='M7 9 L13 23 L16 23 L22 9 L18 9 L14.5 18 L11 9 Z' fill='url(%23g)'/%3E%3Cpath d='M17 9 H23 C25.5 9 27 10.5 27 12.5 C27 14 26 15 24.5 15.5 C26.2 16 27.5 17.2 27.5 19.5 C27.5 22 25.5 23 23 23 H17 Z' fill='none' stroke='url(%23g)' stroke-width='2'/%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- Custom Cursor Elements -->
+  <div class="custom-cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="custom-cursor-outline" id="cursor-outline" aria-hidden="true"></div>
+
+  <!-- Background Lighting & Ambient Canvas -->
+  <div class="ambient-glow orb-1" aria-hidden="true"></div>
+  <div class="ambient-glow orb-2" aria-hidden="true"></div>
+  <div class="ambient-glow orb-3" aria-hidden="true"></div>
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Navigation Bar -->
+  <header class="navbar-wrapper">
+    <nav class="navbar" id="navbar" aria-label="Main Navigation">
+      <!-- Left: Brand Logo & Title -->
+      <a href="#home" class="nav-brand" aria-label="Venusha Bandara Home">
+        <div class="brand-logo">
+          <span class="logo-text">VB</span>
+        </div>
+        <div class="brand-info">
+          <span class="brand-name">Venusha Bandara</span>
+          <span class="brand-subtitle">Software Developer</span>
+        </div>
+      </a>
+
+      <!-- Center: Navigation Links -->
+      <ul class="nav-links" id="nav-links" role="menubar">
+        <li role="none"><a href="#home" class="nav-link active" role="menuitem">Home</a></li>
+        <li role="none"><a href="#about" class="nav-link" role="menuitem">About</a></li>
+        <li role="none"><a href="#skills" class="nav-link" role="menuitem">Skills</a></li>
+        <li role="none"><a href="#projects" class="nav-link" role="menuitem">Projects</a></li>
+        <li role="none"><a href="#education" class="nav-link" role="menuitem">Education</a></li>
+        <li role="none"><a href="#contact" class="nav-link" role="menuitem">Contact</a></li>
+      </ul>
+
+      <!-- Right: Controls -->
+      <div class="nav-actions">
+        <!-- Theme Toggle Button -->
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark/light theme" title="Toggle theme">
+          <svg class="sun-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="moon-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- CTA Button -->
+        <a href="#contact" class="btn btn-sm btn-glow nav-cta">Let's Talk</a>
+
+        <!-- Mobile Hamburger Toggle -->
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="bar bar-1"></span>
+          <span class="bar bar-2"></span>
+          <span class="bar bar-3"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Drawer Menu -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <ul class="mobile-nav-links">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+        <li><a href="#education" class="mobile-nav-link">Education</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+      <div class="mobile-actions">
+        <a href="#contact" class="btn btn-primary btn-block mobile-cta">Let's Talk</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="hero-section" id="home">
+      <div class="container hero-container">
+        <!-- Hero Left Column -->
+        <div class="hero-content reveal-on-scroll">
+          <!-- Availability Badge -->
+          <div class="status-badge">
+            <span class="status-pulse"></span>
+            <span class="status-text">AVAILABLE FOR SOFTWARE ENGINEERING INTERNSHIPS</span>
+          </div>
+
+          <!-- Hero Main Title -->
+          <div class="hero-heading-wrapper">
+            <p class="hero-greeting">Hello, I'm</p>
+            <h1 class="hero-name">
+              <span class="name-first">VENUSHA</span>
+              <span class="name-last gradient-text">BANDARA.</span>
+            </h1>
+          </div>
+
+          <!-- Animated Role Text -->
+          <div class="hero-role-wrapper">
+            <span class="role-static">I am a</span>
+            <span class="typewriter-text" id="typewriter" data-roles='["Software Developer", "Web Developer", "Computing Undergraduate", "Tech Enthusiast"]'>Software Developer</span>
+            <span class="typewriter-cursor">|</span>
+          </div>
+
+          <!-- Short Description -->
+          <p class="hero-description">
+            I'm a Computing and Information Systems undergraduate passionate about building modern web applications, solving real-world problems and exploring innovative technologies.
+          </p>
+
+          <!-- Technology Badges -->
+          <div class="hero-tech-badges">
+            <span class="tech-chip"><i class="tech-icon-dot js-dot"></i>JavaScript</span>
+            <span class="tech-chip"><i class="tech-icon-dot php-dot"></i>PHP</span>
+            <span class="tech-chip"><i class="tech-icon-dot java-dot"></i>Java</span>
+            <span class="tech-chip"><i class="tech-icon-dot python-dot"></i>Python</span>
+            <span class="tech-chip"><i class="tech-icon-dot mysql-dot"></i>MySQL</span>
+            <span class="tech-chip"><i class="tech-icon-dot react-dot"></i>React.js</span>
+          </div>
+
+          <!-- Hero Buttons -->
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary btn-glow">
+              <span>Explore My Projects</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="assets/Venusha-Bandara-CV.pdf" download="Venusha-Bandara-CV.pdf" class="btn btn-secondary">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download My CV</span>
+            </a>
+          </div>
+
+          <!-- Social Icons -->
+          <div class="hero-socials">
+            <a href="https://github.com/venushabandara" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="GitHub Profile" title="GitHub">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+            </a>
+            <a href="https://linkedin.com/in/venusha-bandara" target="_blank" rel="noopener noreferrer" class="social-icon-btn" aria-label="LinkedIn Profile" title="LinkedIn">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+              </svg>
+            </a>
+            <a href="mailto:venushabandara207@gmail.com" class="social-icon-btn" aria-label="Send Email" title="venushabandara207@gmail.com">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Profile Showcase -->
+        <div class="hero-showcase reveal-on-scroll">
+          <div class="profile-composition" id="profile-card">
+            <!-- Orbital Rings -->
+            <div class="orbital-ring ring-outer">
+              <span class="orbit-node node-1"></span>
+            </div>
+            <div class="orbital-ring ring-inner">
+              <span class="orbit-node node-2"></span>
+            </div>
+
+            <!-- Profile Avatar Glow Frame -->
+            <div class="avatar-frame">
+              <div class="avatar-inner">
+                <!-- If profile.jpg is provided, it loads. If not, fallback renders the elegant cyber monogram -->
+                <img src="assets/profile.jpg" alt="Venusha Bandara" class="profile-img" onerror="this.style.display='none'; document.getElementById('avatar-fallback').style.display='flex';">
+                
+                <!-- Fallback VB Initials Composition -->
+                <div class="avatar-fallback" id="avatar-fallback">
+                  <div class="fallback-mesh"></div>
+                  <span class="fallback-initials">VB</span>
+                  <span class="fallback-sub">DEV</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Floating Code Editor Card -->
+            <div class="floating-card code-card" aria-hidden="true">
+              <div class="code-header">
+                <span class="dot red-dot"></span>
+                <span class="dot yellow-dot"></span>
+                <span class="dot green-dot"></span>
+                <span class="code-filename">developer.js</span>
+              </div>
+              <pre class="code-content"><code><span class="c-keyword">const</span> <span class="c-var">venusha</span> = {
+  <span class="c-prop">role</span>: <span class="c-str">'SWE Intern'</span>,
+  <span class="c-prop">univ</span>: <span class="c-str">'SUSL (CIS)'</span>,
+  <span class="c-prop">status</span>: <span class="c-str">'Ready to Build ⚡'</span>
+};</code></pre>
+            </div>
+
+            <!-- Floating Project Stats Card -->
+            <div class="floating-card stats-card" aria-hidden="true">
+              <div class="stats-icon">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                </svg>
+              </div>
+              <div class="stats-text">
+                <span class="stats-val">4+ Projects</span>
+                <span class="stats-sub">Built & Showcased</span>
+              </div>
+            </div>
+
+            <!-- Floating Tech Badges -->
+            <div class="floating-chip chip-java">Java</div>
+            <div class="floating-chip chip-react">React</div>
+            <div class="floating-chip chip-python">Python</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header reveal-on-scroll">
+          <span class="section-tag">ABOUT ME</span>
+          <h2 class="section-title">More than just code.</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- About Bento Grid -->
+        <div class="about-grid">
+          <!-- Main Bio Card -->
+          <div class="about-card bio-card reveal-on-scroll">
+            <div class="card-glow-bg"></div>
+            <div class="card-header">
+              <div class="card-icon-pill">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+                <span>Personal Introduction</span>
+              </div>
+              <span class="card-subtag">Undergraduate</span>
+            </div>
+            <div class="card-body">
+              <h3 class="bio-heading">Transforming ideas into robust digital products.</h3>
+              <p class="bio-paragraph">
+                I'm an undergraduate pursuing a <strong>BSc (Hons) in Computing and Information Systems</strong> at <strong>Sabaragamuwa University of Sri Lanka</strong>.
+              </p>
+              <p class="bio-paragraph">
+                I'm interested in software engineering, web development, database-driven applications and modern technologies. I enjoy designing user-friendly interfaces, building practical applications and continuously improving my programming skills.
+              </p>
+              <p class="bio-paragraph">
+                My approach to software engineering centers around code clarity, pragmatic problem solving, and building intuitive experiences that bridge complex backend logic with delightful frontends.
+              </p>
+            </div>
+          </div>
+
+          <!-- Quick Highlight Card 1: Education -->
+          <div class="about-card edu-card reveal-on-scroll">
+            <div class="card-glow-bg"></div>
+            <div class="card-icon-circle blue-glow">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
+            </div>
+            <div class="highlight-info">
+              <span class="highlight-label">Degree & Institution</span>
+              <h4 class="highlight-title">BSc (Hons) in Computing and Information Systems</h4>
+              <p class="highlight-desc">Sabaragamuwa University of Sri Lanka (2024–2028)</p>
+            </div>
+          </div>
+
+          <!-- Quick Highlight Card 2: Location -->
+          <div class="about-card loc-card reveal-on-scroll">
+            <div class="card-glow-bg"></div>
+            <div class="card-icon-circle purple-glow">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="highlight-info">
+              <span class="highlight-label">Location & Timezone</span>
+              <h4 class="highlight-title">Sri Lanka</h4>
+              <p class="highlight-desc">Open to Remote & On-Site Internships (GMT +5:30)</p>
+            </div>
+          </div>
+
+          <!-- Key Stats Matrix Card -->
+          <div class="about-card stats-matrix-card reveal-on-scroll">
+            <div class="card-glow-bg"></div>
+            <div class="stats-matrix-grid">
+              <div class="matrix-item">
+                <span class="matrix-num" data-count="4">4</span><span class="matrix-plus">+</span>
+                <span class="matrix-label">Featured Projects</span>
+              </div>
+              <div class="matrix-item">
+                <span class="matrix-num" data-count="7">7</span><span class="matrix-plus">+</span>
+                <span class="matrix-label">Core Languages</span>
+              </div>
+              <div class="matrix-item">
+                <span class="matrix-num">2028</span>
+                <span class="matrix-label">Graduation Year</span>
+              </div>
+              <div class="matrix-item">
+                <span class="matrix-num">100</span><span class="matrix-plus">%</span>
+                <span class="matrix-label">Dedication</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. TECHNICAL SKILLS SECTION -->
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header reveal-on-scroll">
+          <span class="section-tag">MY TECH STACK</span>
+          <h2 class="section-title">Tools I use to turn ideas into reality.</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- Skills Grid Container -->
+        <div class="skills-categories-grid">
+          <!-- Category 1: Programming Languages -->
+          <div class="skill-category-card reveal-on-scroll">
+            <div class="cat-header">
+              <div class="cat-icon-wrap blue-accent">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div class="cat-title-wrap">
+                <h3 class="cat-title">Programming Languages</h3>
+                <span class="cat-count">7 Languages</span>
+              </div>
+            </div>
+            <div class="skill-badges-flow">
+              <div class="skill-item">
+                <span class="skill-dot java"></span>
+                <span class="skill-name">Java</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot python"></span>
+                <span class="skill-name">Python</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot js"></span>
+                <span class="skill-name">JavaScript</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot php"></span>
+                <span class="skill-name">PHP</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot sql"></span>
+                <span class="skill-name">SQL</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot html"></span>
+                <span class="skill-name">HTML5</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot css"></span>
+                <span class="skill-name">CSS3</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 2: Frameworks & Libraries -->
+          <div class="skill-category-card reveal-on-scroll">
+            <div class="cat-header">
+              <div class="cat-icon-wrap purple-accent">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <div class="cat-title-wrap">
+                <h3 class="cat-title">Frameworks & Libraries</h3>
+                <span class="cat-count">Full-Stack Tools</span>
+              </div>
+            </div>
+            <div class="skill-badges-flow">
+              <div class="skill-item">
+                <span class="skill-dot spring"></span>
+                <span class="skill-name">Spring Boot</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot node"></span>
+                <span class="skill-name">Node.js</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot react"></span>
+                <span class="skill-name">React.js</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 3: Databases -->
+          <div class="skill-category-card reveal-on-scroll">
+            <div class="cat-header">
+              <div class="cat-icon-wrap blue-accent">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <div class="cat-title-wrap">
+                <h3 class="cat-title">Databases & Storage</h3>
+                <span class="cat-count">Relational & NoSQL</span>
+              </div>
+            </div>
+            <div class="skill-badges-flow">
+              <div class="skill-item">
+                <span class="skill-dot mysql"></span>
+                <span class="skill-name">MySQL</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot mongo"></span>
+                <span class="skill-name">MongoDB</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot maria"></span>
+                <span class="skill-name">MariaDB</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 4: Tools & Platforms -->
+          <div class="skill-category-card reveal-on-scroll">
+            <div class="cat-header">
+              <div class="cat-icon-wrap purple-accent">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+              <div class="cat-title-wrap">
+                <h3 class="cat-title">Developer Tools</h3>
+                <span class="cat-count">Environment & VCS</span>
+              </div>
+            </div>
+            <div class="skill-badges-flow">
+              <div class="skill-item">
+                <span class="skill-dot git"></span>
+                <span class="skill-name">Git</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot github"></span>
+                <span class="skill-name">GitHub</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot postman"></span>
+                <span class="skill-name">Postman</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot vscode"></span>
+                <span class="skill-name">VS Code</span>
+              </div>
+              <div class="skill-item">
+                <span class="skill-dot xampp"></span>
+                <span class="skill-name">XAMPP</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category 5: Concepts & Methodologies (Wide Span) -->
+          <div class="skill-category-card full-span-card reveal-on-scroll">
+            <div class="cat-header">
+              <div class="cat-icon-wrap blue-accent">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <div class="cat-title-wrap">
+                <h3 class="cat-title">Concepts & Architectural Methodologies</h3>
+                <span class="cat-count">Engineering Fundamentals</span>
+              </div>
+            </div>
+            <div class="skill-badges-flow concepts-flow">
+              <div class="skill-item concept-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>REST APIs</span>
+              </div>
+              <div class="skill-item concept-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Object-Oriented Programming</span>
+              </div>
+              <div class="skill-item concept-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>CRUD Operations</span>
+              </div>
+              <div class="skill-item concept-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Authentication and Authorization</span>
+              </div>
+              <div class="skill-item concept-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Session Management</span>
+              </div>
+              <div class="skill-item concept-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Responsive Web Design</span>
+              </div>
+              <div class="skill-item concept-item">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Agile Methodology</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. FEATURED PROJECTS SECTION -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header reveal-on-scroll">
+          <span class="section-tag">SELECTED PROJECTS</span>
+          <h2 class="section-title">Some things I've created.</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- Projects Showcase List -->
+        <div class="projects-list">
+          <!-- Project 01: TraffiX -->
+          <article class="project-card reveal-on-scroll" data-tilt>
+            <div class="project-media">
+              <div class="media-frame">
+                <img src="assets/traffix.png" alt="TraffiX AI Traffic Violation Detection" class="project-img" loading="lazy">
+                <div class="media-overlay">
+                  <span class="ai-badge">AI Computer Vision</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-meta">
+                <span class="project-num">PROJECT 01</span>
+                <span class="project-category">AI / Computer Vision Platform</span>
+              </div>
+              <h3 class="project-title">TraffiX</h3>
+              <p class="project-subtitle">AI-Based Traffic Violation Detection & Monitoring System</p>
+              <p class="project-desc">
+                An intelligent traffic monitoring platform designed to automate vehicle detection and traffic violation identification using AI-powered computer vision.
+              </p>
+              <div class="project-contribution">
+                <div class="contribution-tag">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                  </svg>
+                  <span>My Contribution:</span>
+                </div>
+                <p class="contribution-text">
+                  UI/UX design and frontend development, including dashboards, detected vehicle displays and real-time violation alerts.
+                </p>
+              </div>
+              <div class="project-techs">
+                <span class="p-tech">UI/UX Design</span>
+                <span class="p-tech">Frontend Development</span>
+                <span class="p-tech">Real-time Dashboards</span>
+                <span class="p-tech">Computer Vision UI</span>
+                <span class="p-tech">JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="#contact" class="btn btn-sm btn-outline">
+                  <span>Inquire for Demo</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 02: Clothing Store -->
+          <article class="project-card reverse-layout reveal-on-scroll" data-tilt>
+            <div class="project-media">
+              <div class="media-frame">
+                <img src="assets/clothing-store.png" alt="Clothing Store E-Commerce Application" class="project-img" loading="lazy">
+                <div class="media-overlay">
+                  <span class="fullstack-badge">Full-Stack E-Commerce</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-meta">
+                <span class="project-num">PROJECT 02</span>
+                <span class="project-category">Full-Stack Web Application</span>
+              </div>
+              <h3 class="project-title">Clothing Store</h3>
+              <p class="project-subtitle">PHP/MySQL E-Commerce Web Application</p>
+              <p class="project-desc">
+                A full-stack online clothing store with product browsing, customer interaction, product management and order management. Built with structured relational schemas and responsive interfaces.
+              </p>
+              <div class="project-techs">
+                <span class="p-tech">PHP</span>
+                <span class="p-tech">MySQL</span>
+                <span class="p-tech">HTML5</span>
+                <span class="p-tech">CSS3</span>
+                <span class="p-tech">JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/venushabandara/Clothing-store" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>View on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 03: VenuB Care -->
+          <article class="project-card reveal-on-scroll" data-tilt>
+            <div class="project-media">
+              <div class="media-frame">
+                <img src="assets/venub-care.png" alt="VenuB Care Hospital Management System" class="project-img" loading="lazy">
+                <div class="media-overlay">
+                  <span class="security-badge">Secure RBAC Portals</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-meta">
+                <span class="project-num">PROJECT 03</span>
+                <span class="project-category">Healthcare Enterprise System</span>
+              </div>
+              <h3 class="project-title">VenuB Care</h3>
+              <p class="project-subtitle">Hospital Management System</p>
+              <p class="project-desc">
+                A web-based hospital management application with dedicated Admin, Doctor and Patient portals.
+              </p>
+              <div class="project-feature-list">
+                <div class="feat-badge">Role-based Auth</div>
+                <div class="feat-badge">CRUD Records</div>
+                <div class="feat-badge">Password Hashing</div>
+                <div class="feat-badge">Prepared Statements</div>
+                <div class="feat-badge">CSRF Protection</div>
+                <div class="feat-badge">Session Management</div>
+              </div>
+              <div class="project-techs">
+                <span class="p-tech">PHP</span>
+                <span class="p-tech">MySQL</span>
+                <span class="p-tech">HTML5</span>
+                <span class="p-tech">CSS3</span>
+                <span class="p-tech">JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/venushabandara" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-outline">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>Repository Info</span>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 04: Smart Task Management -->
+          <article class="project-card reverse-layout reveal-on-scroll" data-tilt>
+            <div class="project-media">
+              <div class="media-frame">
+                <img src="assets/task-management.png" alt="Smart Task Management System" class="project-img" loading="lazy">
+                <div class="media-overlay">
+                  <span class="ongoing-badge"><i class="pulse-dot"></i> In Active Development</span>
+                </div>
+              </div>
+            </div>
+            <div class="project-details">
+              <div class="project-meta">
+                <span class="project-num">PROJECT 04</span>
+                <span class="project-category">Full-Stack Enterprise App</span>
+              </div>
+              <h3 class="project-title">Smart Task Management</h3>
+              <p class="project-subtitle">Modern Task & Workflow Tracking System</p>
+              <div class="dev-status-notice">
+                <span class="status-pill ongoing">Active Ongoing Project</span>
+                <span class="status-note">Backend REST API & Frontend integration in progress</span>
+              </div>
+              <p class="project-desc">
+                An ongoing full-stack task management application. Features include creating, organizing, prioritizing and tracking tasks with RESTful APIs.
+              </p>
+              <div class="project-techs">
+                <span class="p-tech">Spring Boot</span>
+                <span class="p-tech">React.js</span>
+                <span class="p-tech">MongoDB</span>
+                <span class="p-tech">RESTful APIs</span>
+              </div>
+              <div class="project-actions">
+                <a href="https://github.com/venushabandara" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-secondary">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                  </svg>
+                  <span>Follow on GitHub</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EDUCATION SECTION -->
+    <section class="section education-section" id="education">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header reveal-on-scroll">
+          <span class="section-tag">ACADEMIC PATHWAY</span>
+          <h2 class="section-title">Education & Background</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- Vertical Timeline -->
+        <div class="timeline-container">
+          <div class="timeline-spine"></div>
+
+          <!-- Timeline Item 1 -->
+          <div class="timeline-item reveal-on-scroll">
+            <div class="timeline-node">
+              <span class="node-dot"></span>
+              <span class="node-ring"></span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-badge">2024 — 2028</div>
+              <h3 class="timeline-inst">Sabaragamuwa University of Sri Lanka</h3>
+              <h4 class="timeline-degree">BSc (Hons) in Computing and Information Systems</h4>
+              <p class="timeline-desc">
+                Engaged in foundational and advanced computer science coursework, including Software Engineering, Database Systems, Object-Oriented Programming, and Web Architectures.
+              </p>
+              <div class="timeline-tags">
+                <span class="t-tag">BSc (Hons) Undergraduate</span>
+                <span class="t-tag">Faculty of Applied Sciences</span>
+                <span class="t-tag">Sri Lanka</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 2 -->
+          <div class="timeline-item reveal-on-scroll">
+            <div class="timeline-node">
+              <span class="node-dot"></span>
+              <span class="node-ring"></span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-badge">2022</div>
+              <h3 class="timeline-inst">Taxilla Central College, Horana</h3>
+              <h4 class="timeline-degree">GCE Advanced Level — Mathematics Stream</h4>
+              <p class="timeline-desc">
+                Completed secondary education with high analytical rigor in Combined Mathematics, Physics, and Chemistry.
+              </p>
+              <div class="timeline-results">
+                <div class="result-badge">
+                  <span class="res-grade">1B 2C</span>
+                  <span class="res-stream">Physical Science (Mathematics Stream)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Timeline Item 3 -->
+          <div class="timeline-item reveal-on-scroll">
+            <div class="timeline-node">
+              <span class="node-dot"></span>
+              <span class="node-ring"></span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-badge">2018</div>
+              <h3 class="timeline-inst">Taxilla Central College, Horana</h3>
+              <h4 class="timeline-degree">GCE Ordinary Level</h4>
+              <p class="timeline-desc">
+                Achieved highest honors with straight distinctions across all subjects, building a strong academic and analytical foundation.
+              </p>
+              <div class="timeline-results">
+                <div class="result-badge gold">
+                  <span class="res-grade">9A</span>
+                  <span class="res-stream">All 9 Subjects Distinction</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. VOLUNTEER EXPERIENCE & ACTIVITIES SECTION -->
+    <section class="section activities-section" id="activities">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header reveal-on-scroll">
+          <span class="section-tag">LEADERSHIP & ENGAGEMENT</span>
+          <h2 class="section-title">Volunteer Experience & Activities</h2>
+          <div class="section-divider"></div>
+        </div>
+
+        <!-- Horizontal Cards Grid -->
+        <div class="activities-grid">
+          <!-- Card 1 -->
+          <div class="activity-card reveal-on-scroll">
+            <div class="act-icon-wrap blue">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <div class="act-content">
+              <div class="act-status-pill">Active Member</div>
+              <h3 class="act-title">Society of Computer Sciences of SUSL</h3>
+              <p class="act-desc">
+                Engaging in departmental hackathons, workshops, coding sessions, and tech community initiatives organized by the Society of Computer Sciences.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="activity-card reveal-on-scroll">
+            <div class="act-icon-wrap green">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <div class="act-content">
+              <div class="act-status-pill eco">Active Member</div>
+              <h3 class="act-title">ZeroPlastic Community of SUSL</h3>
+              <p class="act-desc">
+                Participating in sustainability campaigns, environmental awareness drives, and campus community conservation projects.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="activity-card reveal-on-scroll">
+            <div class="act-icon-wrap purple">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <div class="act-content">
+              <div class="act-status-pill">IEEE Student Branch</div>
+              <h3 class="act-title">IEEE Student Member</h3>
+              <p class="act-desc">
+                Sabaragamuwa University of Sri Lanka Student Branch. Participating in professional IEEE symposiums, webinars, and technical networking.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="activity-card reveal-on-scroll">
+            <div class="act-icon-wrap orange">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <div class="act-content">
+              <div class="act-status-pill logistics">Team Member</div>
+              <h3 class="act-title">Logistics Team Member — IEEE Day 2025</h3>
+              <p class="act-desc">
+                Coordinated on-ground logistics, session scheduling, and technical operations for the IEEE Day 2025 gathering at Sabaragamuwa University.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT SECTION -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header reveal-on-scroll">
+          <span class="section-tag">GET IN TOUCH</span>
+          <h2 class="section-title">HAVE A PROJECT IN MIND?</h2>
+          <p class="section-subtext">Let's create something amazing together.</p>
+          <div class="section-divider"></div>
+        </div>
+
+        <div class="contact-wrapper">
+          <!-- Left: Contact Information Cards -->
+          <div class="contact-info-col reveal-on-scroll">
+            <!-- Email Card with Copy Button -->
+            <div class="contact-card email-card">
+              <div class="c-card-icon blue-glow">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="c-card-details">
+                <span class="c-label">Direct Email</span>
+                <a href="mailto:venushabandara207@gmail.com" class="c-val" id="email-address">venushabandara207@gmail.com</a>
+              </div>
+              <div class="c-actions">
+                <button type="button" class="btn btn-xs btn-outline copy-btn" id="copy-email-btn" title="Copy email address" aria-label="Copy email">
+                  <svg class="copy-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span class="copy-text">Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Phone Card -->
+            <div class="contact-card">
+              <div class="c-card-icon purple-glow">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+              </div>
+              <div class="c-card-details">
+                <span class="c-label">Phone & WhatsApp</span>
+                <a href="tel:+94766645795" class="c-val">+94 76 664 5795</a>
+              </div>
+            </div>
+
+            <!-- GitHub Card -->
+            <div class="contact-card">
+              <div class="c-card-icon blue-glow">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+              </div>
+              <div class="c-card-details">
+                <span class="c-label">GitHub Repository</span>
+                <a href="https://github.com/venushabandara" target="_blank" rel="noopener noreferrer" class="c-val">github.com/venushabandara</a>
+              </div>
+            </div>
+
+            <!-- LinkedIn Card -->
+            <div class="contact-card">
+              <div class="c-card-icon purple-glow">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                </svg>
+              </div>
+              <div class="c-card-details">
+                <span class="c-label">LinkedIn Profile</span>
+                <a href="https://linkedin.com/in/venusha-bandara" target="_blank" rel="noopener noreferrer" class="c-val">linkedin.com/in/venusha-bandara</a>
+              </div>
+            </div>
+
+            <!-- Fast Action Email Button -->
+            <a href="mailto:venushabandara207@gmail.com" class="btn btn-primary btn-glow btn-block email-cta-btn">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+              <span>Write to Venusha Directly</span>
+            </a>
+          </div>
+
+          <!-- Right: Interactive Contact Form -->
+          <div class="contact-form-card reveal-on-scroll">
+            <h3 class="form-title">Send a Quick Message</h3>
+            <p class="form-subtitle">Feel free to reach out for internship opportunities or collaborations.</p>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-group">
+                <label for="form-name">Your Name</label>
+                <input type="text" id="form-name" name="name" class="form-input" placeholder="e.g. Alex Fernando" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-email">Your Email</label>
+                <input type="email" id="form-email" name="email" class="form-input" placeholder="alex@company.com" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-subject">Subject</label>
+                <input type="text" id="form-subject" name="subject" class="form-input" placeholder="Software Engineering Internship Discussion" required>
+              </div>
+
+              <div class="form-group">
+                <label for="form-message">Message</label>
+                <textarea id="form-message" name="message" class="form-textarea" rows="4" placeholder="Hello Venusha, I reviewed your portfolio and would love to connect..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-glow btn-block" id="form-submit-btn">
+                <span>Send Message</span>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+            </form>
+
+            <!-- Form Success Message Toast -->
+            <div class="form-feedback" id="form-feedback" role="alert" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Professional Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="brand-logo sm">
+            <span class="logo-text">VB</span>
+          </div>
+          <div>
+            <span class="footer-name">Venusha Bandara</span>
+            <span class="footer-sub">Software Developer & Computing Undergraduate</span>
+          </div>
+        </div>
+
+        <ul class="footer-nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="footer-socials">
+          <a href="https://github.com/venushabandara" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/venusha-bandara" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+          </a>
+          <a href="mailto:venushabandara207@gmail.com" aria-label="Email">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="copyright">
+          &copy; <span id="year">2026</span> Venusha Bandara. Handcrafted with HTML5, CSS3 &amp; Vanilla JavaScript.
+        </p>
+        <p class="academics">
+          Sabaragamuwa University of Sri Lanka &bull; Computing and Information Systems
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top" title="Scroll to top">
+    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Toast Notification Container -->
+  <div class="toast" id="toast" role="alert" aria-live="assertive"></div>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
+
