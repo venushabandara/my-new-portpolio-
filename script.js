@@ -130,8 +130,15 @@
         this.vx = (Math.random() - 0.5) * 0.45;
         this.vy = (Math.random() - 0.5) * 0.45;
         this.radius = Math.random() * 1.5 + 0.8;
-        this.alpha = Math.random() * 0.5 + 0.2;
-        this.color = Math.random() > 0.4 ? '53, 167, 255' : '168, 85, 247'; // Blue or Purple
+        this.alpha = Math.random() * 0.6 + 0.25;
+        const palette = [
+          '0, 240, 255',   // Electric Cyan
+          '168, 85, 247',  // Cyber Purple
+          '16, 185, 129',  // Radiant Emerald
+          '245, 158, 11',  // Warm Amber
+          '255, 255, 255'  // Starlight White
+        ];
+        this.color = palette[Math.floor(Math.random() * palette.length)];
       }
 
       update() {
@@ -173,11 +180,11 @@
           const dist = Math.sqrt(dx * dx + dy * dy);
 
           if (dist < 110) {
-            const alpha = (1 - dist / 110) * 0.15;
+            const alpha = (1 - dist / 110) * 0.18;
             ctx.beginPath();
             ctx.moveTo(particles[i].x, particles[i].y);
             ctx.lineTo(particles[j].x, particles[j].y);
-            ctx.strokeStyle = `rgba(53, 167, 255, ${alpha})`;
+            ctx.strokeStyle = `rgba(${particles[i].color}, ${alpha})`;
             ctx.lineWidth = 0.7;
             ctx.stroke();
           }
